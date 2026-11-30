@@ -1309,6 +1309,22 @@
       "source.properties": "Pkg.Desc = Android NDK\nPkg.Revision = 30.0.16248370\nPkg.BaseRevision = 30.0.16248370\nPkg.ReleaseName = r30\n"
     }
   ],
+  "https://dl.google.com/android/repository/android-ndk-r31-beta1-linux-arm64.zip": [
+    {
+      "sha1": "be1d2d5505fcee614bb81e43b77abf06b8751be3",
+      "sha256": "5f11af4de8ab987d2f63ae485c3bc1fc0f90dffcc41716fe0ef70a6f581847f9",
+      "sha512": "57e2a2d2f3211af4c47f4c6fb7526388c574bd7fc899af437408879b12fbb352f9a945bae1f8d5c55da0c2ff0e2a4fd71c82ce059c46a8852bf69a8c095394ef",
+      "source.properties": "Pkg.Desc = Android NDK\nPkg.Revision = 31.0.16996043-beta1\nPkg.BaseRevision = 31.0.16996043\nPkg.ReleaseName = r31-beta1\n"
+    }
+  ],
+  "https://dl.google.com/android/repository/android-ndk-r31-beta1-linux-x86_64.zip": [
+    {
+      "sha1": "2447e89ff0cba8cfd78a8d9cc5030a8fb9c20c40",
+      "sha256": "706c07224a913959211708aa7e5ff057022ea67497c688ef9a70c441b63b62b7",
+      "sha512": "44936a9237f90709a68c4e622491d2ce205953b1bd009d53f649e4b17909b09c9c7b6f3b64b78b33e0cd8c7d4304a1e72d2f92562a7aacef2f9a86990a405831",
+      "source.properties": "Pkg.Desc = Android NDK\nPkg.Revision = 31.0.16996043-beta1\nPkg.BaseRevision = 31.0.16996043\nPkg.ReleaseName = r31-beta1\n"
+    }
+  ],
   "https://dl.google.com/android/repository/android-ndk-r9-linux-x86-legacy-toolchains.tar.bz2": [
     {
       "sha256": "26b94f0a5d686b4892cb22b06094751efded0958baed380b2ccce56517fd830b"

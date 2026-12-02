@@ -2899,6 +2899,14 @@
       "source.properties": "Pkg.Revision=23.0\nPkg.Path=cmdline-tools;23.0\nPkg.Desc=Android SDK Command-line Tools\n"
     }
   ],
+  "https://dl.google.com/android/repository/commandlinetools-linux-17093898_latest.zip": [
+    {
+      "sha1": "004febf4fc1c08a429c3a8bb9811ce5b48c69652",
+      "sha256": "c71a5ad028f8cd0ed744b0876beb0007f93d082a7ba3e215685bb2b6420da9d3",
+      "sha512": "fbd33b5d66c4dc202552647b136da3968ed775cd8abf46acc85590f3b2ace640b9692cee24c62827d93195c8b557b7d6172b6bb11886d1db8f2a7afaf03e5e22",
+      "source.properties": "Pkg.Revision=24.0\nPkg.Path=cmdline-tools;24.0\nPkg.Desc=Android SDK Command-line Tools\n"
+    }
+  ],
   "https://dl.google.com/android/repository/commandlinetools-linux-5842447_latest.zip": [
     {
       "sha1": "f331fcfae47e0d0a478e3f2d30ce70b4a69439bc",

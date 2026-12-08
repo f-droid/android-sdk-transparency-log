@@ -7225,6 +7225,14 @@
       "source.properties": "Pkg.UserSrc=false\nPkg.Revision=37.0.3\n"
     }
   ],
+  "https://dl.google.com/android/repository/platform-tools_r37.0.4-linux.zip": [
+    {
+      "sha1": "ea47cb02c83c6194957d618fe62c3d68bccd7f38",
+      "sha256": "dc3b78d8707b2163a510bc6a4715315e7735df71282d5112544fceeb96ad9ec8",
+      "sha512": "9f0b207f1c0739bffbdc7df959fc142694ad3c5eb82976cd49b8a34f47df34964e47c849b898a2365bb1f5fa1b931466ac24a28c39c47f7cafdaffad2edfd683",
+      "source.properties": "Pkg.UserSrc=false\nPkg.Revision=37.0.4\n"
+    }
+  ],
   "https://dl.google.com/android/repository/sdk-tools-linux-4333796.zip": [
     {
       "sha1": "8c7c28554a32318461802c1291d76fccfafde054",

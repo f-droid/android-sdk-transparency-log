@@ -5332,6 +5332,14 @@
       "source.properties": "Pkg.UserSrc=false\nPkg.Revision=37.4.3\nPkg.Path=emulator\nPkg.Desc=Android Emulator\nPkg.BuildId=17110731"
     }
   ],
+  "https://dl.google.com/android/repository/emulator-linux_x64-17187113.zip": [
+    {
+      "sha1": "632639d71ab7f72fd5c4a25c8c1a91371e3027f9",
+      "sha256": "93826f2dc759cae027405858ead08001ddbd2180b95ff1cddf9d1a7bb6c95a5a",
+      "sha512": "04e6b8a67ae6063843fb840e3fe1b4550cb62a60d8040e91a5cb4e908bf17b1fb2557aaac6024002b44462ddd458521be29f871dc23be15c2ba463271aad46d8",
+      "source.properties": "Pkg.UserSrc=false\nPkg.Revision=37.4.4\nPkg.Path=emulator\nPkg.Desc=Android Emulator\nPkg.BuildId=17187113"
+    }
+  ],
   "https://dl.google.com/android/repository/emulator-linux_x64-7033400.zip": [
     {
       "sha1": "3cec9833ab787ed496f727a9e152332ef2b4b00c",

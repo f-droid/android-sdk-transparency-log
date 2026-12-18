@@ -2789,6 +2789,14 @@
       "source.properties": "Pkg.Revision = 4.1.2\nPkg.Path = cmake;4.1.2\nPkg.Desc = CMake 4.1.2\n"
     }
   ],
+  "https://dl.google.com/android/repository/cmake-4.4.5-linux.zip": [
+    {
+      "sha1": "3ca6a09505f014957714ad9fced7bf1180920376",
+      "sha256": "c18fde67bf408fe2c2e8f83f12d00c6936d4319d5a3bdde27f3c72152e3d0c90",
+      "sha512": "623c399914a9154e2940008dbf83366e355218e132d5a02fe285f922009b4fa9c452b8efe1d461a53c32521026ee6b5a13a6eb96baefcd18c339bcc5f6092275",
+      "source.properties": "Pkg.Revision = 4.4.5\nPkg.Path = cmake;4.4.5\nPkg.Desc = CMake 4.4.5\n"
+    }
+  ],
   "https://dl.google.com/android/repository/commandlinetools-linux-10320515_latest.zip": [
     {
       "sha1": "26048ffc9a0b0b6ef0fe491e3796486d2387f043",
